@@ -1044,6 +1044,8 @@ help:
 	echo "loongarch64             > LoongArch 64-bit" && \
 	echo "loongarch64-lsx         > LoongArch 64-bit with SIMD eXtension" && \
 	echo "loongarch64-lasx        > LoongArch 64-bit with Advanced SIMD eXtension" && \
+	echo "wasm32                  > WebAssembly 32-bit with SIMD (Emscripten, COMPCXX=em++)" && \
+	echo "wasm32-relaxed-simd     > WebAssembly 32-bit with relaxed SIMD (Emscripten, COMPCXX=em++)" && \
 	echo "" && \
 	echo "Supported compilers:" && \
 	echo "" && \
